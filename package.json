@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.1",
+    "@prisma/client": "^6.19.0",
+    "ioredis": "^5.8.2",
+    "nestjs-cls": "^6.0.1",
+    "node-vault": "^0.10.9",
+    "zod": "^3.25.76"
+  }
+}
